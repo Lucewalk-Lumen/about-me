@@ -16,7 +16,7 @@ Every product here is shaped by three disciplines I bring from my daily work:
 
 - **From peer review — the grounding discipline.** I review manuscripts for a living, so my agents are built to answer the way a reviewer reads: every scale points to its source publication, every theory entry carries its literature trail, and when evidence is missing the agent says *so* instead of improvising. Several packages ship with dedicated citation-integrity and de-AI-flavor rules.
 - **From engineering — the compliance discipline.** Packages go through a sensitive-info and ownership precheck before publication; the ones that touch personal data ship with `PRIVACY.md`, encrypted PII handling and desensitized archives; operations are reversible by design; and every package has exactly one version source of truth.
-- **From teaching — the workflow discipline.** Each expert is modeled on a real course, research project or consulting engagement, then iterated across semesters of actual use until it earns its own repository. Seventeen of them made it to the platform.
+- **From teaching — the workflow discipline.** Each expert is modeled on a real course, research project or consulting engagement, then iterated across semesters of actual use until it earns its own repository. Twenty-three products now have their own repositories (21 source/skill repos and 2 public landing pages for paid or closed-source packs).
 
 ## The three product lines
 
@@ -36,7 +36,8 @@ Every product here is shaped by three disciplines I bring from my daily work:
 | Product | What makes it different |
 |---|---|
 | [teaching-helper-team](https://github.com/Lucewalk-Lumen/teaching-helper-team) | The deepest teaching pack — **nine experts and 18 skills** covering course architecture, case writing, material extraction, knowledge wikis, plus built-in citation-integrity and de-AI-flavor rules for classroom deliverables. |
-| [course-tutor](https://github.com/Lucewalk-Lumen/course-tutor) | Course companion for teachers (v2.4.0, full build source): roster import, learning analytics, participation scoring, weekly teaching briefings — nine Python modules and a data-hub config you can audit and extend. Ships with a student-edition build pipeline. |
+| [course-tutor](https://github.com/Lucewalk-Lumen/course-tutor) | **v3.0.0 — 课研导师**: turn course materials into an interactive, offline digital textbook with self-built themes, instant grading and four exercise types, plus a one-click dynamic courseware reader. Full build source included. |
+| [course-companion](https://github.com/Lucewalk-Lumen/course-companion) | **v3.0.2 — 耘学** unified course-companion client: roster import, mastery tracking, exam generation and teaching analytics in one build. |
 | [campus-ppt-helper](https://github.com/Lucewalk-Lumen/campus-ppt-helper) | A six-member team for teaching and academic slide decks — from outline to speaker-ready pages. |
 | [erp-teaching-team](https://github.com/Lucewalk-Lumen/erp-teaching-team) | Seven experts for ERP courses — course design, cases and lab setups grounded in real enterprise processes. |
 | [college-competition-coaching-team](https://github.com/Lucewalk-Lumen/college-competition-coaching-team) | Competition coaching for student teams — planning, mentoring and stage-gate review. |
@@ -50,6 +51,9 @@ Every product here is shaped by three disciplines I bring from my daily work:
 | [kb-library-team](https://github.com/Lucewalk-Lumen/kb-library-team) | Knowledge-base governance — one chief knowledge officer with six internalized domains (ingest, classify, promote, index, grounded Q&A, archive), four-pool maturity gates and hard ingestion guardrails (≤50 files per batch). |
 | [ai-butler](https://github.com/Lucewalk-Lumen/ai-butler) | Teacher workbench (offline-first): todos, schedule, teaching calendar with `.ics` import, morning/weekly briefings — single-file HTML plus a local bridge, your data never leaves the machine; optional end-to-end encrypted sync. |
 | [distill](https://github.com/Lucewalk-Lumen/distill) | Condense long material into structured, citable summaries — reading time in, reference-ready out. |
+| [genai-literacy-auditor](https://github.com/Lucewalk-Lumen/genai-literacy-auditor) | GenAI literacy auditor — teaching and research compliance checks against course and publication standards. |
+| [media-demand-recon](https://github.com/Lucewalk-Lumen/media-demand-recon) | Content refinery — media demand reconnaissance, topic planning and content production workflows. |
+| [opc-market-insight-team](https://github.com/Lucewalk-Lumen/opc-market-insight-team) | Market research and project evaluation — structured insight from raw market signals to a defensible decision. |
 | [ghost-workspace-hunter](https://github.com/Lucewalk-Lumen/ghost-workspace-hunter) | Skill — reversible cleanup of corrupted WorkBuddy workspaces: database backup first, active-session guard, trash instead of delete. |
 | [fde-frontline-team](https://github.com/Lucewalk-Lumen/fde-frontline-team) | FDE frontline deployment — scenario diagnostics, loop redesign and workshop mentoring for frontline delivery loops. |
 | [touyan-expert-team](https://github.com/Lucewalk-Lumen/touyan-expert-team) | Investment-research expert team — multi-role pipeline over A-share & US market data, company deep-dives and backtesting; informational, not financial advice. |
@@ -112,8 +116,9 @@ MIT — see [LICENSE](LICENSE). Third-party assets are documented in each produc
 - [obhrm-research-innovation-studio](https://github.com/Lucewalk-Lumen/obhrm-research-innovation-studio):付费研创工坊(v1.4.0,公开落地页,经 WorkBuddy 专家中心安装)——六专业协作:文献综述、论文与基金写作、同行评审、选刊投稿(28,241 刊 / 149,117 条评级)与 108 项 R 方法索引,每步设质量关卡并标注来源成熟度
 
 ### 🎓 教学线
+- [course-companion](https://github.com/Lucewalk-Lumen/course-companion):v3.0.2 耘学·课程伴学统一端——名册导入、掌握度追踪、试题生成与教学分析一体化
 - [teaching-helper-team](https://github.com/Lucewalk-Lumen/teaching-helper-team):九专家十八技能,三层架构,六大预设工作流
-- [course-tutor](https://github.com/Lucewalk-Lumen/course-tutor):课程伴学精灵·教师版(含完整源码与学生版构建线)
+- [course-tutor](https://github.com/Lucewalk-Lumen/course-tutor):v3.0.0 课研导师——把课程资料创作成可交互数字教材,支持自建主题、即时判分与四类互动练习,一键产出动态教学课件,含完整源码
 - [campus-ppt-helper](https://github.com/Lucewalk-Lumen/campus-ppt-helper):六成员流水线的教学课件制作
 - [erp-teaching-team](https://github.com/Lucewalk-Lumen/erp-teaching-team):五教练覆盖选型、概念、练习、进度全周期
 - [college-competition-coaching-team](https://github.com/Lucewalk-Lumen/college-competition-coaching-team):大学生赛事教练团
@@ -124,6 +129,9 @@ MIT — see [LICENSE](LICENSE). Third-party assets are documented in each produc
 - [kb-library-team](https://github.com/Lucewalk-Lumen/kb-library-team):智博资料室——知识库治理:首席知识官统筹摄入/分类/晋升/索引/有据问答/归档六域,四池成熟度门禁,单次摄入≤50 文件护栏
 - [ai-butler](https://github.com/Lucewalk-Lumen/ai-butler):教师工作台(离线优先)
 - [distill](https://github.com/Lucewalk-Lumen/distill):蒸馏师——长文进、可引用摘要出
+- [genai-literacy-auditor](https://github.com/Lucewalk-Lumen/genai-literacy-auditor):生成式 AI 素养审查员——教学与研究的合规性检查
+- [media-demand-recon](https://github.com/Lucewalk-Lumen/media-demand-recon):内容炼金坊——媒体需求侦察、选题规划与内容生产流水线
+- [opc-market-insight-team](https://github.com/Lucewalk-Lumen/opc-market-insight-team):市场立项团——从原始市场信号到可辩护决策的结构化调研与评估
 - [ghost-workspace-hunter](https://github.com/Lucewalk-Lumen/ghost-workspace-hunter):幽灵工作空间猎手(技能)
 - [fde-frontline-team](https://github.com/Lucewalk-Lumen/fde-frontline-team):FDE 前线部署团——场景诊断、闭环重设计与工作坊辅导
 - [touyan-expert-team](https://github.com/Lucewalk-Lumen/touyan-expert-team):投研星图团——多角色投研流水线(A股/美股数据、公司深研、回测),内容仅供信息参考非投资建议
