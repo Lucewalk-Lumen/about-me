@@ -24,11 +24,12 @@ Every product here is shaped by three disciplines I bring from my daily work:
 
 | Product | What makes it different |
 |---|---|
-| [obhrm-brain-trust](https://github.com/Lucewalk-Lumen/obhrm-brain-trust) | A theory & scale knowledge base with **grounded, citation-first answers** — fuzzy word-form matching that still respects exact provenance, explicit "not covered by source" labels, maturity-gated entries (idea → draft → official → archive), and coverage tracking across 130+ theory entries and curated scales (from Hawthorne studies to the burnout three-dimensional model). |
+| [obhrm-brain-trust](https://github.com/Lucewalk-Lumen/obhrm-brain-trust) | **v2.0.0 — course-learning companion** (a deliberate direction change from the former four-library reference tool). A three-role team — course guide, textbook lecturer and scale-interpretation specialist — covers a 12-chapter / 31-section textbook through a locate–explain–self-test chain, with textbook-matched scales and maturity flags. |
 | [academic-literature-analysis-team](https://github.com/Lucewalk-Lumen/academic-literature-analysis-team) | Bibliometric analysis over your own library — from raw exports to a **review skeleton** you can actually write against. |
 | [mplus-stats-coach](https://github.com/Lucewalk-Lumen/mplus-stats-coach) | Statistics coaching for Mplus — syntax guidance, modeling decisions and output interpretation, tuned for students who need to defend their choices. |
 | [endnote-analysis](https://github.com/Lucewalk-Lumen/endnote-analysis) | Turns an EndNote library into citation-structure and research-profile insights — built on the author's own daily literature-management workflow. |
 | [obhrm-research-collaboration-team](https://github.com/Lucewalk-Lumen/obhrm-research-collaboration-team) | **Public landing page** for the full OBHRM research pipeline — **seven agents** across the lifecycle (topic modeling → literature review → paper writing → grant proposals → data analysis → journal selection & submission → revision / response to reviewers), with EndNote/Zotero import and a security baseline (no hardcoded keys, least-privilege, input-bounds, operation audit). Install via the WorkBuddy Expert Center. |
+| [obhrm-research-innovation-studio](https://github.com/Lucewalk-Lumen/obhrm-research-innovation-studio) | **Paid** six-specialist research studio (**v1.4.0**) — literature review, paper & grant writing, peer review, journal submission (28,241 journals / 149,117 ratings) and an index of 108 R methods, with a quality gate at every step and explicit source-maturity flags. **Public landing page**; install via the WorkBuddy Expert Center. |
 
 ### 🎓 Teaching line — built on real classrooms, semester after semester
 
@@ -103,11 +104,12 @@ MIT — see [LICENSE](LICENSE). Third-party assets are documented in each produc
 ## 产品目录(三条产品线)
 
 ### 🔬 研究线(OB & HRM)
-- [obhrm-brain-trust](https://github.com/Lucewalk-Lumen/obhrm-brain-trust):12 章教材 × 145 理论 × 601 量表 × 108 R 方法的四库溯源问答
+- [obhrm-brain-trust](https://github.com/Lucewalk-Lumen/obhrm-brain-trust):v2.0.0 组织行为学学习伙伴(方向调整,由原四库溯源工具改为课程学习)——课程导览、教材主讲与量表认知三位成员,覆盖 12 章 31 节教材,提供定位→讲解→自测链路,量表按教材匹配并标注来源状态
 - [academic-literature-analysis-team](https://github.com/Lucewalk-Lumen/academic-literature-analysis-team):学术文献计量分析,从题录到综述骨架
 - [mplus-stats-coach](https://github.com/Lucewalk-Lumen/mplus-stats-coach):语法实验室、方法顾问与输出门诊三环辅导
 - [endnote-analysis](https://github.com/Lucewalk-Lumen/endnote-analysis):EndNote 引用结构与综述骨架
 - [obhrm-research-collaboration-team](https://github.com/Lucewalk-Lumen/obhrm-research-collaboration-team):公开落地页(经 WorkBuddy 专家中心安装)——OBHRM 全流程研究流水线,由七位智能体覆盖研究全生命周期:选题建模 → 文献综述 → 论文写作 → 基金申报 → 数据分析 → 选刊投稿 → 返修回应(全程 EndNote/Zotero 题录导入);安全基线:无硬编码密钥、最小权限、输入越界校验、操作审计
+- [obhrm-research-innovation-studio](https://github.com/Lucewalk-Lumen/obhrm-research-innovation-studio):付费研创工坊(v1.4.0,公开落地页,经 WorkBuddy 专家中心安装)——六专业协作:文献综述、论文与基金写作、同行评审、选刊投稿(28,241 刊 / 149,117 条评级)与 108 项 R 方法索引,每步设质量关卡并标注来源成熟度
 
 ### 🎓 教学线
 - [teaching-helper-team](https://github.com/Lucewalk-Lumen/teaching-helper-team):九专家十八技能,三层架构,六大预设工作流

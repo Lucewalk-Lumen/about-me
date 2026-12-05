@@ -3,6 +3,13 @@
 > **Version source of truth**: the `version` field in each package's `.codebuddy-plugin/plugin.json`.
 > Detailed per-package history lives in each package's own `CHANGELOG.md`.
 
+## 2026-12-05 · OBHRM line: landing page, direction change and alignment report
+
+- Added `obhrm-research-innovation-studio` (**paid**, v1.4.0) as a **public landing page** repository — capabilities, grounding and install path documented; no package source in the repo, consistent with the collaboration-team landing page;
+- `obhrm-brain-trust` **changed direction** to **v2.0.0** — from the former four-library reference tool (theory/scale/R/textbook) to a course-learning companion (course guide + textbook lecturer + scale-interpretation, 12 chapters / 31 sections, locate–explain–self-test). The source repository was updated accordingly; the old four-library build is retired, not merged;
+- Added the alignment verification report under `docs/` (`OBHRM三专家团_迭代对齐与一致性核验报告_20261205.md`): the paid studio package is byte-identical to its final 1.4.0 build, all 11 review findings are independently re-verified, and cross-package differences are positioning differences, not missed iterations;
+- Catalog entries (EN/ZH) updated for the direction change and the new paid landing page.
+
 ## 2026-10-24 · kb-library-team structure fix
 
 - Restored the missing `.codebuddy-plugin/plugin.json` (the source zip was shipped incomplete);
