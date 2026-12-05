@@ -7,15 +7,16 @@ type: software
 authors:
   - given-names: Bu
     family-names: Xing
-version: baseline-20261023
-date-released: "2026-10-23"
+version: catalog-20261205
+date-released: "2026-12-05"
 license: MIT
 repository-code: "https://github.com/Lucewalk-Lumen/about-me"
 abstract: >-
-  A collection of 17 expert teams, agents and skills built for the
-  WorkBuddy platform, covering OB & HRM research (theory and scale
-  knowledge bases, literature analysis), teaching assistants, and
-  personal productivity tools.
+  A collection of 23 expert teams, agents and skills (21 source/skill
+  repositories plus 2 public landing pages) built for the WorkBuddy
+  platform, covering OB & HRM research (theory and scale knowledge
+  bases, literature analysis), teaching assistants, and personal
+  productivity tools.
 keywords:
   - WorkBuddy
   - expert-team
