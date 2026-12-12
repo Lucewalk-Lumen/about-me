@@ -24,7 +24,7 @@ Every product here is shaped by three disciplines I bring from my daily work:
 
 | Product | What makes it different |
 |---|---|
-| [obhrm-brain-trust](https://github.com/Lucewalk-Lumen/obhrm-brain-trust) | **v2.0.0 — course-learning companion** (a deliberate direction change from the former four-library reference tool). A three-role team — course guide, textbook lecturer and scale-interpretation specialist — covers a 12-chapter / 31-section textbook through a locate–explain–self-test chain, with textbook-matched scales and maturity flags. |
+| [obhrm-brain-trust](https://github.com/Lucewalk-Lumen/obhrm-brain-trust) | Course-learning companion: a three-role team covering a 12-chapter / 31-section textbook through a locate–explain–self-test chain, with textbook-matched scales. |
 | [academic-literature-analysis-team](https://github.com/Lucewalk-Lumen/academic-literature-analysis-team) | Bibliometric analysis over your own library — from raw exports to a **review skeleton** you can actually write against. |
 | [mplus-stats-coach](https://github.com/Lucewalk-Lumen/mplus-stats-coach) | Statistics coaching for Mplus — syntax guidance, modeling decisions and output interpretation, tuned for students who need to defend their choices. |
 | [endnote-analysis](https://github.com/Lucewalk-Lumen/endnote-analysis) | Turns an EndNote library into citation-structure and research-profile insights — built on the author's own daily literature-management workflow. |
