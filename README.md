@@ -39,7 +39,7 @@ Every product here is shaped by three disciplines I bring from my daily work:
 | [course-tutor](https://github.com/Lucewalk-Lumen/course-tutor) | **v3.0.0 — 课研导师**: turn course materials into an interactive, offline digital textbook with self-built themes, instant grading and four exercise types, plus a one-click dynamic courseware reader. Full build source included. |
 | [course-companion](https://github.com/Lucewalk-Lumen/course-companion) | **v3.0.2 — 耘学** unified course-companion client: roster import, mastery tracking, exam generation and teaching analytics in one build. |
 | [campus-ppt-helper](https://github.com/Lucewalk-Lumen/campus-ppt-helper) | A six-member team for teaching and academic slide decks — from outline to speaker-ready pages. |
-| [erp-teaching-team](https://github.com/Lucewalk-Lumen/erp-teaching-team) | Seven experts for ERP courses — course design, cases and lab setups grounded in real enterprise processes. |
+| [erp-teaching-team](https://github.com/Lucewalk-Lumen/erp-teaching-team) | **v1.1.0** — ERP teaching team: course design, cases and lab setups grounded in real enterprise processes, now with implementation coaching, data-migration and permission-design coverage. |
 | [college-competition-coaching-team](https://github.com/Lucewalk-Lumen/college-competition-coaching-team) | Competition coaching for student teams — planning, mentoring and stage-gate review. |
 
 ### 🧭 Practice & tooling line — consulting discipline and the factory that builds the ecosystem
@@ -120,7 +120,7 @@ MIT — see [LICENSE](LICENSE). Third-party assets are documented in each produc
 - [teaching-helper-team](https://github.com/Lucewalk-Lumen/teaching-helper-team):九专家十八技能,三层架构,六大预设工作流
 - [course-tutor](https://github.com/Lucewalk-Lumen/course-tutor):v3.0.0 课研导师——把课程资料创作成可交互数字教材,支持自建主题、即时判分与四类互动练习,一键产出动态教学课件,含完整源码
 - [campus-ppt-helper](https://github.com/Lucewalk-Lumen/campus-ppt-helper):六成员流水线的教学课件制作
-- [erp-teaching-team](https://github.com/Lucewalk-Lumen/erp-teaching-team):五教练覆盖选型、概念、练习、进度全周期
+- [erp-teaching-team](https://github.com/Lucewalk-Lumen/erp-teaching-team):v1.1.0 五教练覆盖选型、概念、练习、进度全周期,新增实施教练、数据迁移与单据流权限设计
 - [college-competition-coaching-team](https://github.com/Lucewalk-Lumen/college-competition-coaching-team):大学生赛事教练团
 
 ### 🧭 实践与工具线
