@@ -1,7 +1,12 @@
 
+## 2026-12-12 · Incremental package updates
+
+- erp-teaching-team bumped to **v1.1.0** — added implementation coaching, data-migration and document-flow / permission-design references; repository synced from the release package.
+- course-tutor v3.0.0 repository refreshed from the 12-06 build — digital-textbook shell, theme engine and design references updated; added check_question_count.py to the MCQ-paper skill.
+
 ## 2026-12-05 · Repository sync with local release packages
 
-- Synced 10 existing package repositories to their current local release versions: college-competition-coaching-team 1.1.0, course-tutor 3.0.0, cademic-literature-analysis-team 1.0.2, campus-ppt-helper 1.0.5, kb-library-team 1.1.1, de-frontline-team 1.1.0, mplus-stats-coach 1.0.1, 	eaching-helper-team 2.1.1, 	ouyan-expert-team 1.0.1, workbuddy-expert-studio 1.2.2;
+- Synced 10 existing package repositories to their current local release versions: college-competition-coaching-team 1.1.0, course-tutor 3.0.0, academic-literature-analysis-team 1.0.2, campus-ppt-helper 1.0.5, kb-library-team 1.1.1, fde-frontline-team 1.1.0, mplus-stats-coach 1.0.1, teaching-helper-team 2.1.1, touyan-expert-team 1.0.1, workbuddy-expert-studio 1.2.2;
 - Published four new public source repositories: course-companion 3.0.2, genai-literacy-auditor 1.1.0, media-demand-recon 1.0.1, opc-market-insight-team 2.0.0;
 - Aligned obhrm-brain-trust 2.0.0, ghost-workspace-hunter 2.0.0 and obhrm-research-collaboration-team 1.4.0 with their local release packages.
 # Cross-package Changelog
